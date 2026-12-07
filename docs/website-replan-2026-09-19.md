@@ -26,7 +26,7 @@
 ## 參考與內容使用
 - 視覺與服務呈現參考：https://moving-lab.tw/ 、 https://cheap-moving.com/
 - 知識題材參考：https://www.movehome.com.tw/knowledges 。未複製其文章或圖片，內容以步步自身服務範圍獨立撰寫；未引用對方年資、評價、保證或價格。
-- 課程主辦與資料來源：https://www.tidyman.com.tw/product/moving-helper-1day/ 。查核日期 2026-09-19，頁面 NT$3,000、1 日課；場次及條款以原站為準。未複製課程照片，使用既有打包情境圖並標示非課程現場。
+- 課程主辦與資料來源：https://www.tidyman.com.tw/product/moving-helper-1day/ 。查核日期 2026-09-19，頁面 NT$3,600、1 日課；場次及條款以原站為準。未複製課程照片，使用既有打包情境圖並標示非課程現場。
 - 公平會加盟資訊揭露：https://www.ftc.gov.tw/internet/main/doc/docDetail.aspx?docid=13265&uid=1214
 - 汽車運輸業管理規則：https://www.mvdis.gov.tw/webMvdisLaw/LawArticle.aspx?LawID=E0001081
 
