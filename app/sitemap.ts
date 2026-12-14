@@ -12,6 +12,8 @@ const staticPaths = [
   '',
   '/about',
   '/services',
+  '/packing-cost',
+  '/new-taipei-moving',
   '/process',
   '/pricing',
   '/faq',
@@ -69,6 +71,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const casePaths = caseRecords.map(item => `/cases/${item.id}`);
   const paths = [...new Set([...staticPaths, ...services.map(service => serviceHref(service.id)), ...guidePaths, ...newsPaths, ...casePaths])];
   const dates = new Map<string, Date>(paths.map(path => [path, modified(path === '/privacy' ? '2026-09-18' : contentPublished)]));
+  dates.set('/packing-cost', modified('2026-12-14'));
+  dates.set('/new-taipei-moving', modified('2026-12-14'));
   for (const guide of guideRecords) dates.set(`/guides/${guide.id}`, modified(guide.date));
   dates.set('/guides', latest(guideRecords.map(guide => guide.date)));
   for (const item of newsRecords) dates.set(`/news/${item.id}`, modified(item.date));
@@ -79,6 +83,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     url: `${siteUrl}${path}`,
     lastModified: dates.get(path),
     changeFrequency: path === '' ? 'weekly' : 'monthly',
-    priority: path === '' ? 1 : path.startsWith('/services') || path === '/pricing' || path === '/process' ? 0.8 : 0.6,
+    priority: path === '' ? 1 : path.startsWith('/services') || path === '/pricing' || path === '/process' || path === '/packing-cost' || path === '/new-taipei-moving' ? 0.8 : 0.6,
   }));
 }
