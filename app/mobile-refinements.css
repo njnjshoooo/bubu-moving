@@ -45,3 +45,14 @@
 }
 @media(max-width:380px){.refined-footer .footer-contacts{align-self:start}}
 @media(min-width:761px) and (max-width:1024px){input:not([type=checkbox]):not([type=radio]),select,textarea,[data-slot=select-trigger]{font-size:16px!important;min-height:48px}.booking-page{grid-template-columns:1fr;gap:26px}.booking-page>aside{position:static}.booking-page .booking-price{display:none}.booking-form .field-grid{grid-template-columns:1fr 1fr}}
+.answer-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:8px 0 28px}
+.answer-actions .line-button,.answer-actions .primary{min-height:48px;padding:12px 18px;font-size:15px}
+.answer-table-wrap{overflow-x:auto;margin:8px 0 20px}
+.answer-table{width:100%;border-collapse:collapse;font-size:15px}
+.answer-table caption{caption-side:top;text-align:left;font-weight:700;font-size:18px;color:#102747;padding:0 0 12px}
+.answer-table th,.answer-table td{border-bottom:1px solid #dce6eb;padding:14px 12px;text-align:left;vertical-align:top;line-height:1.75}
+.answer-table th{font-weight:700;color:#102747;background:#f3f6f9}
+.answer-table td{color:#536977}
+.section-note a{color:#0754d6;font-weight:700;white-space:nowrap}
+@media(max-width:760px){#home-faq .section-note{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding-right:76px}}
+.home-lead{max-width:760px;margin:28px 0 0;font-size:17px;line-height:1.9;color:#3d5570}
